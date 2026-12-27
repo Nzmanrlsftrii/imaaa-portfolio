@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="id">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Nizma Nurul Safitri | IT Support | Bogor, Indonesia</title>
+  <meta name="description" content="Portfolio Nizma Nurul Safitri: IT Support, IT Administrator, dan Web Developer.">
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div id="bar"></div>
+  <header><a href="#home" class="brand">Nizma N. Safitri</a><button id="lang">EN</button><button id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav"><a href="#home">Home</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#education">Education</a><a href="#gallery">Gallery</a><a href="#contact">Contact</a></nav>
+  </header>
+  <main>
+
+    <!-- ========== HALAMAN UTAMA ========== -->
+    <section id="home" class="hero"><canvas id="net" aria-hidden="true"></canvas>
+      <div>
+        <p class="tag">Nizma Nurul Safitri | IT Support | Bogor, Indonesia</p>
+        <h1>Nizma<br>Nurul <span>Safitri</span></h1>
+        <p class="role">IT Support | IT Administrator | Web Developer</p>
+        <p class="type" id="type"></p>
+        <p>Fresh graduate SMK, lulusan Teknik Komputer dan Jaringan yang tertarik pada teknologi informasi, pengelolaan sistem dan data, serta pengembangan website.</p>
+        <p class="btns"><a class="btn gold" href="#projects">View My Projects</a><a class="btn" data-link="cv">Download CV</a></p>
+        <p class="btns"><a data-link="linkedin">LinkedIn</a><a data-link="github">GitHub</a></p>
+      </div>
+    </section>
+
+    <div class="marquee" aria-hidden="true">
+      <div id="marquee"></div>
+    </div>
+    <!-- ========== TENTANG SAYA ========== -->
+    <section id="about">
+      <h2>About Me</h2>
+      <div class="split">
+        <div>
+          <p>Saya terbiasa bekerja dengan teliti dan bertanggung jawab, mampu berkomunikasi dengan baik, serta dapat bekerja secara individu maupun dalam tim.</p>
+          <p>Saya memiliki pengalaman PKL di PT Nandya Karya Perkasa pada divisi Quality Assurance Laboratorium, serta kemampuan pemrograman dasar.</p>
+          <div class="term">
+            <p>Coba klik salah satu perintah:</p>
+            <p class="btns"><button data-cmd="whoami">whoami</button><button data-cmd="pengalaman">pengalaman</button><button data-cmd="sertifikat">sertifikat</button></p>
+            <pre id="out" aria-live="polite">$ _</pre>
+          </div>
+        </div>
+        <figure><img class="zoom" src="assets/images/kereta.webp" loading="lazy" alt="Nizma di dalam kereta">
+        </figure>
+      </div>
+    </section>
+
+
+    <!-- ========== SKILL (daftarnya ada di script.js) ========== -->
+    <section id="skills">
+      <h2>Skill Signals</h2>
+      <p>Pilih kategori atau cari kemampuan.</p><input id="find" type="search" placeholder="Cari, misalnya MikroTik" aria-label="Cari skill">
+      <div id="tabs" class="btns"></div>
+      <div id="chips" aria-live="polite"></div>
+    </section>
+
+
+    <!-- ========== PROYEK (datanya ada di script.js) ========== -->
+    <section id="projects">
+      <h2>Projects</h2>
+      <div id="cards"></div>
+    </section>
+
+
+    <!-- ========== PENGALAMAN ========== -->
+    <section id="experience">
+      <h2>Professional Journey</h2>
+      <ol class="line">
+        <li>
+          <h3>Business Operations Associate</h3>
+          <p class="meta">Asriquatic, Oktober – Desember 2026</p>
+          <details name="job" open>
+            <summary>Sales &amp; Marketing</summary>
+            <ul>
+              <li>Mengelola pertanyaan pelanggan, komunikasi, dan tindak lanjut penjualan domestik maupun internasional.</li>
+              <li>Menyiapkan penawaran harga, konfirmasi pesanan, dan proposal penjualan.</li>
+              <li>Riset pasar serta identifikasi calon importir dan mitra bisnis internasional.</li>
+              <li>Mendukung penjualan ekspor: pertanyaan produk, koordinasi pengiriman, dan dokumentasi pelanggan.</li>
+              <li>Mengelola promosi produk dan pemasaran digital di media sosial.</li>
+            </ul>
+          </details>
+          <details name="job">
+            <summary>Administrasi</summary>
+            <ul>
+              <li>Menyiapkan faktur, penawaran harga, catatan penjualan, dan dokumen bisnis.</li>
+              <li>Mengelola basis data pelanggan, catatan transaksi, dan dokumentasi penjualan.</li>
+              <li>Mengoordinasikan pemrosesan pesanan, konfirmasi pembayaran, dan pengiriman.</li>
+              <li>Mengatur dokumen operasional dan memelihara catatan bisnis yang akurat.</li>
+            </ul>
+          </details>
+          <details name="job">
+            <summary>IT Support</summary>
+            <ul>
+              <li>Mengelola konten situs web perusahaan dan pemeliharaan dasar.</li>
+              <li>Membantu pengembangan bisnis digital dan sistem berbasis web.</li>
+              <li>Dukungan teknis dasar perangkat keras, perangkat lunak, dan jaringan.</li>
+            </ul>
+          </details>
+        </li>
+        <li>
+          <h3>Quality Assurance Laboratorium (PKL)</h3>
+          <p class="meta">PT Nandya Karya Perkasa, Januari – April 2025</p>
+          <ul>
+            <li>Membantu pengecekan, pengelolaan data, dan penyusunan laporan laboratorium.</li>
+            <li>Mengoperasikan Microsoft Office untuk administrasi dan input data.</li>
+            <li>Menyortir serta mengecek kualitas teh sesuai standar perusahaan.</li>
+            <li>Bekerja sama dalam tim dengan teliti, disiplin, dan tepat waktu sesuai prosedur industri.</li>
+          </ul>
+        </li>
+      </ol>
+    </section>
+
+
+    <!-- ========== PENDIDIKAN & SERTIFIKASI ========== -->
+    <section id="education">
+      <h2>Education &amp; Sertifikasi</h2>
+      <h3>SMKS Al-Hadiid 1 Cileungsi</h3>
+      <p class="meta">Teknik Komputer dan Jaringan, 2023 – 2026</p>
+      <ul>
+        <li>Sertifikasi Kompetensi Teknik Jaringan Komputer</li>
+        <li>Sertifikasi PKL PT Nandya Karya Perkasa</li>
+        <li>Sertifikasi Perancangan Website Kesehatan Mental “Easey”</li>
+      </ul>
+      <h3 class="cert-title">Prestasi Olimpiade</h3>
+      <div class="certs">
+        <figure><img class="zoom" src="assets/images/cert-emas-informatika.webp" width="1079" height="753" loading="lazy" alt="Medali Emas Informatika">
+          <figcaption><b>Medali Emas Informatika</b><span>POSBANAS, 1 Februari 2026</span></figcaption></figure>
+        <figure><img class="zoom" src="assets/images/cert-emas-fisika.webp" width="1080" height="757" loading="lazy" alt="Medali Emas Fisika">
+          <figcaption><b>Medali Emas Fisika</b><span>POSBANAS, 1 Februari 2026</span></figcaption></figure>
+        <figure><img class="zoom" src="assets/images/cert-emas-bahasa.webp" width="1079" height="749" loading="lazy" alt="Medali Emas Bahasa Indonesia">
+          <figcaption><b>Medali Emas Bahasa Indonesia</b><span>POSBANAS, 1 Februari 2026</span></figcaption></figure>
+        <figure><img class="zoom" src="assets/images/cert-emas-fiqih.webp" width="1080" height="765" loading="lazy" alt="Medali Emas Fiqih">
+          <figcaption><b>Medali Emas Fiqih</b><span>POSBANAS, 1 Februari 2026</span></figcaption></figure>
+        <figure><img class="zoom" src="assets/images/cert-emas-pancasila.webp" width="1079" height="758" loading="lazy" alt="Medali Emas Pendidikan Pancasila">
+          <figcaption><b>Medali Emas Pendidikan Pancasila</b><span>POSBANAS, 1 Februari 2026</span></figcaption></figure>
+        <figure><img class="zoom" src="assets/images/cert-perak-fisika.webp" width="1079" height="761" loading="lazy" alt="Medali Perak Fisika">
+          <figcaption><b>Medali Perak Fisika</b><span>OSKANTARA, 25 Januari 2026</span></figcaption></figure>
+        <figure><img class="zoom" src="assets/images/cert-perunggu-informatika.webp" width="1080" height="753" loading="lazy" alt="Medali Perunggu Informatika">
+          <figcaption><b>Medali Perunggu Informatika</b><span>OSKANTARA, 25 Januari 2026</span></figcaption></figure>
+      </div>
+      <h3 class="cert-title">Sertifikat Proyek</h3>
+      <div class="certs">
+        <figure><img class="zoom" src="assets/images/cert-eduattend.webp" width="1400" height="990" loading="lazy" alt="Proyek EduAttend">
+          <figcaption><b>Proyek EduAttend</b><span>Full-Stack Developer, 24 November 2026</span></figcaption></figure>
+        <figure><img class="zoom" src="assets/images/cert-easey.webp" width="1400" height="990" loading="lazy" alt="Karya Ilmiah Website “Easey”">
+          <figcaption><b>Karya Ilmiah Website “Easey”</b><span>14 Februari 2026</span></figcaption></figure>
+      </div>
+    </section>
+
+
+    <!-- ========== GALERI FOTO ========== -->
+    <section id="gallery">
+      <h2>Documentation Gallery</h2>
+      <div class="gallery">
+        <figure class="tall"><img class="zoom" src="assets/images/teknis.webp" loading="lazy" alt="Nizma memasang klem pada pipa menggunakan obeng">
+        </figure>
+        <figure><img class="zoom" src="assets/images/cawang.webp" loading="lazy" alt="Nizma menunggu di peron Stasiun Cawang">
+        </figure>
+        <figure><img class="zoom" src="assets/images/carrier.webp" loading="lazy" alt="Nizma dengan carrier di peron">
+        </figure>
+      </div>
+    </section>
+
+
+    <!-- ========== KONTAK (link diisi di script.js) ========== -->
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>Terbuka untuk peluang di bidang IT Support, IT Administration, dan Web Development.</p>
+      <p class="btns"><a class="btn gold" data-link="email">Email</a><a class="btn" data-link="whatsapp">WhatsApp</a><a class="btn" data-link="linkedin">LinkedIn</a><a class="btn" data-link="github">GitHub</a><a class="btn" data-link="cv">Download CV</a></p>
+    </section>
+  </main>
+  <footer>© 2026 Nizma Nurul Safitri | IT Support | Bogor, Indonesia</footer>
+  <a id="top" href="#home" aria-label="Kembali ke atas">↑</a>
+  <p id="toast" role="status"></p>
+  <dialog id="modal"></dialog>
+  <dialog id="box"><img alt=""><button>Tutup</button></dialog>
+  <script src="script.js"></script>
+</body>
+
+</html>
