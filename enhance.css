@@ -1,0 +1,76 @@
+/* SCROLL SNAP */
+html{scroll-snap-type:y proximity}
+section,footer{scroll-snap-align:start}
+body{overscroll-behavior-y:contain}
+footer{scroll-snap-align:end;padding-bottom:120px}
+
+/* BOTTOM NAVIGATION */
+header nav,header #menu{display:none!important}
+header #lang{margin-left:auto}
+#dock{display:flex;flex-direction:row;position:fixed;z-index:6;top:auto;left:50%;right:auto;translate:-50% 0;bottom:calc(12px + env(safe-area-inset-bottom));width:min(480px,calc(100% - 20px));margin:0;padding:6px;gap:4px;background:#131d30f2;border:1px solid #d9b56f55;border-radius:24px;backdrop-filter:blur(12px)}
+#dock a,#dock button{flex:1;display:grid;justify-items:center;gap:2px;padding:7px 2px;border:0;border-radius:18px;font-size:.72rem;line-height:1.3;color:var(--muted);transform:none}
+#dock a.on{background:var(--gold);color:var(--bg);font-weight:800}
+#dock svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+#top{bottom:96px}#toast{bottom:100px}
+
+/* BOTTOM SHEET */
+#sheet,#modal{margin:auto auto 0;width:min(720px,100%);max-width:100%;max-height:85dvh;border-radius:24px 24px 0 0;border-width:1px 0 0;overscroll-behavior:contain;transition:translate .25s}
+#sheet[open],#modal[open]{animation:up .35s cubic-bezier(.2,.8,.2,1)}
+#sheet::before,#modal::before{content:"";display:block;width:48px;height:5px;margin:-10px auto 18px;border-radius:5px;background:#d9b56f88}
+#sheet .links{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+#sheet .links a{padding:14px;border:1px solid #d9b56f33;border-radius:14px;color:var(--text)}
+@keyframes up{from{translate:0 100%}}
+
+/* PULL TO REFRESH */
+#ptr{position:fixed;z-index:10;top:0;left:50%;translate:-50% calc(var(--p,0px) - 60px);width:44px;height:44px;display:grid;place-items:center;border-radius:50%;background:var(--gold);color:var(--bg);font-size:1.5rem;font-weight:800}
+#ptr.spin span{animation:spin .7s linear infinite}
+@keyframes spin{to{rotate:360deg}}
+
+/* MAGNETIC */
+.btn.gold,button.gold{display:inline-block;transition:translate .2s ease-out,background .2s}
+.btn.gold:hover,button.gold:hover{transform:none}
+
+/* SPOTLIGHT CARD */
+.spot{background-image:radial-gradient(260px circle at var(--x,-500px) var(--y,-500px),#f0d49b40,transparent 70%)!important;background-color:var(--card)}
+.spot:hover{border-color:var(--gold)}
+.term.spot{background-color:#060911}
+
+/* MARQUEE DUA ARAH */
+.marquee{font-size:1rem;padding:10px 0}
+.marquee.alt{background:var(--bg2);color:var(--gold);border-block:1px solid #d9b56f55}
+.marquee.alt div{animation-direction:reverse}
+
+/* STICKY STACKING CARDS (proyek) */
+#cards .project{position:sticky;margin-bottom:8vh;background-color:var(--card);box-shadow:0 -10px 30px #0009;transform-origin:top}
+@media(max-width:860px){
+ #cards .project{gap:12px;padding:14px;font-size:.9rem;line-height:1.55}
+ #cards .project>img{max-height:26dvh}
+ #cards .project .btns{margin-top:8px}
+}
+
+/* SPOTLIGHT SERTIFIKAT */
+.certs figure::after{background:radial-gradient(240px circle at var(--x,-500px) var(--y,-500px),#f0d49b66,transparent 70%)}
+.certs figure.spot:hover{box-shadow:0 0 36px #d9b56f66}
+
+/* DOKUMENTASI model marquee */
+#files h3{margin:22px 0 12px}
+.reel{overflow:hidden}
+.reel>div{display:flex;width:max-content;animation:run linear infinite}
+.reel:hover>div,.reel:active>div,.reel:focus-within>div{animation-play-state:paused}
+.reel figure{margin:0 14px 0 0;flex:none}
+.reel img{width:240px;height:180px;object-fit:cover;border-radius:12px}
+.reel.design img{width:180px;height:240px;object-fit:contain;background:var(--card)}
+@media(max-width:600px){.reel img{width:180px;height:135px}.reel.design img{width:150px;height:200px}}
+@media(prefers-reduced-motion:reduce){.reel{overflow-x:auto}.reel>div{animation:none}.reel .copy{display:none}}
+
+/* SCROLL REVEAL */
+.js section>*{opacity:1}
+.js .rv{opacity:0;translate:0 44px;transition:opacity .7s var(--d,0s),translate .7s var(--d,0s),transform .3s,border-color .3s}
+.js .rv.in{opacity:1;translate:none}
+
+@media(prefers-reduced-motion:reduce){
+ html{scroll-snap-type:none}
+ .js .rv{opacity:1;translate:none}
+ #sheet[open],#modal[open],.marquee div{animation:none}
+}
+

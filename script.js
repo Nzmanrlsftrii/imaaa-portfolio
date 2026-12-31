@@ -114,6 +114,7 @@ const LINKS = {
   github: "https://github.com/Nzmanrlsftrii", 
   email: "mailto:nizmanuruls.10@gmail.com", // mailto:nama@email.com
   whatsapp: "https://wa.me/6285281029801", // https://wa.me/628xxxxxxxxxx
+  instagram: "https://www.instagram.com/znmrls_/",
   cv: "assets/CV-Nizma-Nurul-Safitri.pdf" // assets/CV-Nizma.pdf (salin file PDF ke folder assets)
 };
 const img = n => `assets/images/${n}.webp`;
